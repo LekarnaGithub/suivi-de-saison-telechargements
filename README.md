@@ -1,6 +1,8 @@
 # Suivi de saison
 
-Application Windows gratuite pour suivre tes personnages, ta semaine et ta saison dans World of Warcraft (Mythique+, raid, Grand Coffre).
+**Pour World of Warcraft Retail.** Les versions Classic ne sont pas prises en charge.
+
+Application Windows gratuite pour suivre tes personnages, ta semaine et ta saison : Mythique+, raid et Grand Coffre.
 
 **[Télécharger la dernière version](https://github.com/LekarnaGithub/suivi-de-saison-telechargements/releases/latest)** : ouvre la page, puis clique sur le fichier qui finit par `-installateur.exe`.
 
