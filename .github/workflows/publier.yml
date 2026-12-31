@@ -1,0 +1,14 @@
+# Met en ligne la version déposée sur cette branche. Rien n'est écrasé si elle existe déjà.
+name: Publier la version
+on:
+  push: { branches: [publication] }
+permissions: { contents: write }
+jobs:
+  publier:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          v=$(cat version/numero)
+          gh release create "v$v" version/*.exe version/latest.json --target main --title "Version $v" --notes-file version/notes.md --latest

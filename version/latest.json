@@ -1,0 +1,11 @@
+{
+ "version": "0.2.1",
+ "notes": "[[\"0.2.1\", \"Notes de patch automatiques\", [[\"Nouveau\", \"Patchs : les notes officielles et les actus de Wowhead se lisent toutes seules, pour les classes de tes personnages.\"], [\"Corrigé\", \"La fenêtre des objectifs s’ouvre bien une fois les Grands Coffres récupérés, et plus avant.\"], [\"Corrigé\", \"La fenêtre des objectifs garde la même taille et la même place quand tu changes de personnage ou de choix.\"]]], [\"0.2.0\", \"Blizzard, Warcraft Logs et mises à jour\", [[\"Nouveau\", \"Blizzard : les boss de la semaine, l’équipement et les clés se remplissent dès que tu te déconnectes du personnage.\"], [\"Nouveau\", \"Warcraft Logs : tes parses de raid arrivent dans Ranking.\"], [\"Nouveau\", \"Un guide étape par étape pour créer tes clés, qui sont rangées dans le coffre de Windows.\"], [\"Nouveau\", \"Les prochaines versions s’installent en un clic, depuis l’appli.\"]]], [\"0.1.0\", \"Première version d’essai\", [[\"Nouveau\", \"Suivi de tes personnages, de ta semaine et de ta saison, avec les données de Raider.IO.\"]]]]",
+ "pub_date": "2026-12-31T02:11:10Z",
+ "platforms": {
+  "windows-x86_64": {
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBPbHpRR2JvdHdwTFgxWVNuMUpyU2xTRkVSTlZQaXFaSzd6enRkM1haYytLY2xka2FjSFRlc3FNU2drU1ExM2xhUWppRXQrT1NManprWncyeWM2aXlEWGZKdTduQlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgyNjI2CWZpbGU6U3VpdmkgZGUgc2Fpc29uXzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQpzWHJ2K0hsSU5hYWlSL1RkaWRWbnZ6czc5ajFVQmlWbWtEVmpWVmY0cDlIMkZvSm9FNkltUkhXUmNmZStPK3NPZGV5MWdkR0VSeEpMNm9EbktWdkhCUT09Cg==",
+   "url": "https://github.com/LekarnaGithub/suivi-de-saison-telechargements/releases/download/v0.2.1/Suivi-de-saison-0.2.1-installateur.exe"
+  }
+ }
+}
