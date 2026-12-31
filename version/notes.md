@@ -1,8 +1,17 @@
-**Notifications et barre d’état**
+**L’appli parle anglais**
 
-- **Nouveau :** Notifications de Windows : quand tes données ont changé, et le jour où il faut s’y mettre avant le reset.
-- **Nouveau :** L’appli peut rester réduite dans la barre d’état, près de l’horloge, et se mettre à jour en arrière-plan.
-- **Nouveau :** Réglages, Windows : notifications, fermeture de la fenêtre et démarrage avec Windows.
-- **Amélioré :** On voit tout de suite que l’appli concerne World of Warcraft Retail : titre, menu, accueil et page de téléchargement.
+- **Nouveau :** L’appli existe en français et en anglais. La langue suit celle de Windows et se change dans Réglages, Apparence.
+- **Nouveau :** Tous les royaumes d’Europe sont dans la liste, et plus seulement les royaumes français.
+- **Amélioré :** En anglais, les donjons, les raids, les boss et les notes de patch prennent leur nom officiel.
 
-Pour installer l’appli : télécharge `Suivi-de-saison-0.4.0-installateur.exe`. Si tu l’as déjà, elle te propose cette version toute seule.
+Pour installer l’appli : télécharge `Suivi-de-saison-0.5.0-installateur.exe`. Si tu l’as déjà, elle te propose cette version toute seule.
+
+---
+
+**The app speaks English**
+
+- **New:** The app is available in French and English. The language follows Windows and can be changed in Settings, Appearance.
+- **New:** Every European realm is now in the list, not just the French ones.
+- **Improved:** In English, dungeons, raids, bosses and patch notes use their official names.
+
+To install the app: download `Suivi-de-saison-0.5.0-installateur.exe`. If you already have it, it offers this version on its own.
