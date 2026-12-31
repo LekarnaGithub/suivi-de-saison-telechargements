@@ -1,19 +1,17 @@
-**Synchronisation à ton rythme**
+**Signaler un problème**
 
-- **Nouveau :** Réglages, Connexions : choisis à quel rythme l’appli lit chaque site, de 5 minutes à une fois par jour, ou seulement avec le bouton Synchroniser.
-- **Amélioré :** Raider.IO et Blizzard sont lus toutes les 15 minutes, au lieu d’une heure. Warcraft Logs est lu toutes les heures, au lieu de trois.
-- **Amélioré :** Chaque site affiche l’heure de sa dernière lecture. S’il demande une pause, l’appli attend et reprend toute seule.
-- **Corrigé :** Guide Blizzard : le dessin de l’étape 3 n’est plus coupé quand l’aide est ouverte.
+- **Nouveau :** Réglages, À propos : un bouton pour signaler un problème en deux minutes, sans créer de compte. La version et la page ouverte sont déjà remplies, jamais tes personnages ni tes clés.
+- **Nouveau :** Si l’appli se ferme toute seule, elle te propose une fois de le signaler à la réouverture.
+- **Amélioré :** Le texte d’un « ? » s’affiche maintenant partout juste en dessous, et en italique.
 
-Pour installer l’appli : télécharge `Suivi-de-saison-0.5.1-installateur.exe`. Si tu l’as déjà, elle te propose cette version toute seule.
+Pour installer l’appli : télécharge `Suivi-de-saison-0.6.0-installateur.exe`. Si tu l’as déjà, elle te propose cette version toute seule.
 
 ---
 
-**Sync at your own pace**
+**Report a problem**
 
-- **New:** Settings, Connections: choose how often the app reads each site, from every 5 minutes to once a day, or only with the Sync button.
-- **Improved:** Raider.IO and Blizzard are read every 15 minutes instead of every hour. Warcraft Logs is read every hour instead of every three.
-- **Improved:** Each site shows when it was last read. If it asks for a pause, the app waits and resumes on its own.
-- **Fixed:** Blizzard guide: the picture in step 3 is no longer cut off when the help is open.
+- **New:** Settings, About: a button to report a problem in two minutes, no account needed. The version and open page are already filled in, never your characters or your keys.
+- **New:** If the app closes on its own, it offers once to report it when it reopens.
+- **Improved:** The text behind a “?” now always appears right below it, in italics.
 
-To install the app: download `Suivi-de-saison-0.5.1-installateur.exe`. If you already have it, it offers this version on its own.
+To install the app: download `Suivi-de-saison-0.6.0-installateur.exe`. If you already have it, it offers this version on its own.
