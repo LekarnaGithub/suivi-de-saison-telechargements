@@ -53,6 +53,21 @@ After that, the app offers new versions on its own and installs them in one clic
 
 **You need:** Windows 10 or 11, 64-bit (tested on Windows 11), an Internet connection and characters on a European realm. WoW Classic is not supported.
 
+<details>
+<summary><b>Check the downloaded file</b> (optional)</summary>
+
+GitHub shows a fingerprint, `sha256`, next to each file of the [latest version](https://github.com/LekarnaGithub/suivi-de-saison-telechargements/releases/latest). If your file has the same one, it has not been modified.
+
+Open PowerShell in the file’s folder, then type:
+
+```powershell
+Get-FileHash .\Suivi-de-saison-*-installateur.exe
+```
+
+After that, there is nothing to do: the app checks the signature of each update on its own before installing it.
+
+</details>
+
 ## The addon, if you want more
 
 The app works without an addon. If you turn its addon on in **Settings › Connections**, the app installs it in the game and keeps it up to date. It is in beta and adds:

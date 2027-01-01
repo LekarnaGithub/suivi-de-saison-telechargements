@@ -53,6 +53,21 @@ Ensuite, l’appli te propose elle-même les nouvelles versions et les installe 
 
 **Il te faut :** Windows 10 ou 11 en 64 bits (essayée sous Windows 11), une connexion Internet et des persos sur un royaume européen. WoW Classic n’est pas pris en charge.
 
+<details>
+<summary><b>Vérifier le fichier téléchargé</b> (facultatif)</summary>
+
+GitHub affiche une empreinte, `sha256`, à côté de chaque fichier de la [dernière version](https://github.com/LekarnaGithub/suivi-de-saison-telechargements/releases/latest). Si celle de ton fichier est identique, il n’a pas été modifié.
+
+Ouvre PowerShell dans le dossier du fichier, puis tape :
+
+```powershell
+Get-FileHash .\Suivi-de-saison-*-installateur.exe
+```
+
+Ensuite, tu n’as plus à t’en occuper : l’appli vérifie elle-même la signature de chaque mise à jour avant de l’installer.
+
+</details>
+
 ## L’addon, si tu en veux plus
 
 L’appli marche sans addon. Si tu actives le sien dans **Réglages › Connexions**, elle l’installe dans le jeu et le garde à jour. Il est en bêta et ajoute :
