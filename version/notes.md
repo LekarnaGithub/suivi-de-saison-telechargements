@@ -1,21 +1,21 @@
-**Addon WoW, troisième étape**
+**Chiffres exacts**
 
-- **Nouveau :** Menu Statistiques, rempli par l’addon : clés, morts, records, dégâts, raid et temps de jeu. Il apparaît dès que l’addon est activé.
-- **Nouveau :** Les clés déjà terminées cette saison sont reprises de l’historique du jeu.
-- **Amélioré :** Après un /reload ou une déconnexion, l’appli se met à jour en quelques secondes au lieu d’une minute.
-- **Nouveau :** Réglages, Connexions : la version de l’addon, sa date d’installation et l’heure de la dernière lecture.
-- **Corrigé :** La Carte Gouffre n’est plus cochée trop tôt quand elle est en banque ou lue pendant un combat.
+- **Corrigé :** L’ilvl est exact, par exemple 321,69 au lieu de 322. Les conseils utilisent aussi ce chiffre.
+- **Corrigé :** Le score est exact, par exemple 2 912,5 au lieu de 2 913, comme sur Raider.IO.
+- **Nouveau :** Un message prévient quand l’addon n’est pas encore prévu pour le patch en cours.
+- **Amélioré :** Dans la liste des addons du jeu, l’addon a son icône et se trouve dans « Qualité de vie ».
+- **Corrigé :** Dans une petite fenêtre, le menu de gauche n’a plus de grosse barre de défilement.
 
-Pour installer l’appli : télécharge `Suivi-de-saison-0.9.0-installateur.exe`. Si tu l’as déjà, elle te propose cette version toute seule.
+Pour installer l’appli : télécharge `Suivi-de-saison-0.9.1-installateur.exe`. Si tu l’as déjà, elle te propose cette version toute seule.
 
 ---
 
-**WoW addon, third step**
+**Exact numbers**
 
-- **New:** A Statistics menu, filled in by the addon: keys, deaths, records, damage, raids and time played. It appears as soon as the addon is turned on.
-- **New:** Keys already completed this season are taken from the game’s own history.
-- **Improved:** After a /reload or a logout, the app updates within seconds instead of a minute.
-- **New:** Settings, Connections: the addon version, its install date and the time of the last reading.
-- **Fixed:** Trovehunter’s Bounty is no longer ticked too early when it is in the bank or read during a fight.
+- **Fixed:** Item level is exact, for example 321.69 instead of 322. The advice uses this number too.
+- **Fixed:** The score is exact, for example 2,912.5 instead of 2,913, as on Raider.IO.
+- **New:** A message tells you when the addon is not ready yet for the current patch.
+- **Improved:** In the game’s addon list, the addon has its own icon and sits under “Quality of Life”.
+- **Fixed:** In a small window, the left menu no longer has a thick scrollbar.
 
-To install the app: download `Suivi-de-saison-0.9.0-installateur.exe`. If you already have it, it offers this version on its own.
+To install the app: download `Suivi-de-saison-0.9.1-installateur.exe`. If you already have it, it offers this version on its own.
